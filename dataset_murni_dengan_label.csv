@@ -1,0 +1,311 @@
+3. Usia,4. Jenis Kelamin,5. Semester,6. Tempat Tinggal,7. Rata-rata Jam Tidur per Hari,8. Frekuensi Olahraga per Minggu,9. Saya menggunakan perangkat digital (HP/laptop) untuk keperluan akademik selama lebih dari 6 jam per hari.,10. Lebih dari 70% aktivitas akademik saya dilakukan menggunakan perangkat digital (HP/laptop).,11. Saya sering menggunakan lebih dari satu perangkat digital secara bersamaan (misalnya laptop dan HP) selama minimal 1 jam dalam sehari.,12. Aktivitas pemrograman dan praktikum biasanya menghabiskan waktu lebih dari 8 jam dalam satu minggu.,13. Saya sering menghabiskan waktu lebih dari 3 jam dalam satu sesi di depan layar untuk mengerjakan tugas pemrograman.,"14. Ketika mendekati deadline praktikum, durasi penggunaan perangkat digital saya meningkat menjadi lebih dari 8 jam dalam sehari.",15. Proses debugging atau perbaikan error dalam pemrograman sering memakan waktu lebih dari 1 jam untuk satu masalah.,"16. Selama menjalani aktivitas akademik berbasis digital, saya jarang merasakan perasaan positif seperti gembira atau bangga atas apa yang saya kerjakan.",17. Saya sering merasa enggan atau sulit memulai tugas yang berkaitan dengan aktivitas akademik berbasis digital.,18. Tuntutan dari aktivitas akademik berbasis digital membuat saya merasa tidak memiliki harapan terhadap hasil yang akan saya capai.,"19. Saat menghadapi aktivitas akademik berbasis digital, saya kerap merasa sedih dan tertekan secara emosional.",20. Aktivitas akademik yang melibatkan penggunaan teknologi digital tidak lagi menimbulkan rasa antusias dalam diri saya.,"21. Ketika mengalami kesulitan dalam aktivitas akademik berbasis digital, saya merasa diri saya tidak cukup berharga.",22. Keterlibatan saya dalam aktivitas akademik berbasis digital membuat saya memandang hidup sebagai sesuatu yang kurang berarti.,"23. Saat berhadapan dengan tugas akademik berbasis digital, saya merasakan mulut menjadi kering.","24. Dalam situasi tertentu saat mengerjakan aktivitas digital, saya merasa napas menjadi tidak teratur meskipun tidak sedang beraktivitas fisik.","25. Ketika mengerjakan pemrograman atau tugas digital, tubuh saya menunjukkan tanda gemetar, terutama pada bagian tangan.",26. Saya sering khawatir tidak mampu mengendalikan diri dan melakukan kesalahan saat mengikuti praktikum pemrograman atau aktivitas akademik berbasis digital.,27. Tekanan yang muncul dari aktivitas akademik berbasis digital membuat saya merasa hampir kehilangan kendali.,"28. Tanpa melakukan aktivitas fisik, saya dapat merasakan perubahan detak jantung ketika menghadapi tuntutan tugas digital.","29. Ketika terlibat dalam aktivitas akademik berbasis digital, saya merasakan ketakutan yang muncul tanpa sebab yang jelas.",30. Saya merasa sulit beristirahat setelah lama melakukan aktivitas akademik berbasis digital.,31. Saya mudah bereaksi berlebihan saat menghadapi masalah dalam tugas digital.,32. Saya merasa kelelahan dan kehilangan energi akibat tuntutan tugas digital.,33. Saya merasa gelisah saat harus mengerjakan aktivitas akademik berbasis digital.,34. Saya sulit merasa tenang ketika menjalani aktivitas digital untuk perkuliahan.,35. Saya sulit bersabar saat mengalami gangguan ketika mengerjakan tugas digital.,36. Perasaan saya mudah tersentuh oleh hasil atau penilaian dari tugas digital.,label
+19–21,Laki-laki,8,Kost / kontrakan,6 - 7 jam,Tidak pernah,3,5,5,5,5,4,4,3,4,2,1,1,1,1,1,1,1,3,1,2,3,4,2,5,3,2,4,4,Normal
+19–21,Laki-laki,8,Kost / kontrakan,< 5 jam,Tidak pernah,5,5,5,3,3,5,1,2,2,2,1,1,1,1,5,1,1,3,3,1,1,5,5,5,2,2,5,5,Kecenderungan Stres
+19–21,Laki-laki,8,Bersama orang tua,< 5 jam,1 - 2 kali,5,5,5,5,4,5,3,2,1,2,1,1,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,1,Normal
+19–21,Perempuan,8,Kost / kontrakan,6 - 7 jam,1 - 2 kali,2,5,4,3,4,4,4,4,3,3,3,3,3,3,3,3,2,4,2,3,3,3,3,4,4,4,4,4,Normal
+22–24,Perempuan,8,Kost / kontrakan,5 - 6 jam,1 - 2 kali,3,5,5,5,5,4,5,5,5,4,5,5,5,4,4,4,4,4,4,5,5,5,5,5,5,5,5,4,Kecenderungan Stres
+22–24,Laki-laki,8,Bersama orang tua,6 - 7 jam,1 - 2 kali,4,4,4,3,4,3,3,3,3,3,3,3,3,3,3,4,1,3,3,3,3,3,3,3,3,3,3,3,Normal
+19–21,Laki-laki,4,Kost / kontrakan,5 - 6 jam,1 - 2 kali,2,4,2,5,4,5,5,5,1,1,1,2,1,1,1,2,2,3,1,1,1,1,1,1,1,1,1,1,Normal
+19–21,Laki-laki,4,Kost / kontrakan,5 - 6 jam,1 - 2 kali,5,4,5,4,3,4,5,4,3,3,4,3,4,3,5,5,5,5,5,5,4,4,5,5,5,4,5,3,Kecenderungan Kecemasan
+< 19,Perempuan,2,Kost / kontrakan,6 - 7 jam,Tidak pernah,3,5,4,3,4,4,2,3,3,3,1,3,2,3,3,2,2,3,3,3,3,2,1,1,3,3,1,3,Kecenderungan Stres
+< 19,Perempuan,4,Bersama orang tua,6 - 7 jam,1 - 2 kali,4,5,4,3,4,4,3,3,3,2,3,3,4,2,2,4,2,4,3,3,3,3,2,4,2,3,2,4,Normal
+19–21,Perempuan,4,Bersama orang tua,5 - 6 jam,1 - 2 kali,5,5,5,3,3,4,3,3,3,3,3,3,5,2,1,1,3,4,1,3,4,2,3,5,3,3,4,4,Kecenderungan Stres
+19–21,Perempuan,8,Bersama orang tua,5 - 6 jam,1 - 2 kali,3,4,1,3,5,5,4,3,2,2,3,2,2,2,1,1,3,4,2,3,2,4,4,5,4,3,4,3,Normal
+22–24,Perempuan,8,Kost / kontrakan,5 - 6 jam,1 - 2 kali,4,4,4,4,4,4,4,2,4,3,2,2,2,2,4,4,4,4,4,4,4,4,4,4,4,2,4,5,Kecenderungan Stres
+19–21,Perempuan,8,Kost / kontrakan,5 - 6 jam,1 - 2 kali,3,4,4,4,4,4,4,2,3,3,3,2,1,1,2,2,1,3,2,1,2,3,3,4,3,3,3,4,Normal
+19–21,Perempuan,8,Bersama orang tua,5 - 6 jam,1 - 2 kali,4,5,4,3,4,5,4,3,3,4,3,2,2,2,2,2,3,4,2,2,2,4,2,4,2,2,2,4,Normal
+22–24,Perempuan,8,Kost / kontrakan,< 5 jam,1 - 2 kali,2,3,4,4,4,2,5,2,3,2,2,2,2,2,2,3,3,4,3,2,3,4,3,4,3,3,4,4,Normal
+19–21,Laki-laki,4,Bersama orang tua,5 - 6 jam,Tidak pernah,3,5,4,4,4,4,4,3,3,3,3,3,3,3,4,2,2,3,2,4,4,4,2,4,3,4,3,3,Normal
+22–24,Laki-laki,2,Bersama orang tua,6 - 7 jam,Tidak pernah,2,2,2,2,2,3,5,3,5,5,5,5,5,5,5,5,5,4,5,3,3,4,5,4,5,4,5,5,Kecenderungan Depresi
+19–21,Perempuan,4,Kost / kontrakan,5 - 6 jam,1 - 2 kali,3,4,4,4,4,4,5,3,4,3,4,3,4,4,4,3,5,4,4,5,4,4,4,4,5,4,4,4,Kecenderungan Stres
+22–24,Perempuan,8,Bersama orang tua,5 - 6 jam,1 - 2 kali,3,4,1,1,5,4,5,3,3,3,4,3,4,3,4,2,1,4,5,4,4,3,4,5,4,3,3,3,Kecenderungan Depresi
+19–21,Perempuan,6,Kost / kontrakan,5 - 6 jam,> 4 kali,5,5,5,5,3,5,5,4,3,3,1,1,1,1,2,1,1,3,1,3,1,5,3,5,3,3,3,4,Normal
+19–21,Laki-laki,6,Kost / kontrakan,> 7 jam,Tidak pernah,5,5,4,5,5,5,4,5,3,2,2,1,1,1,1,2,1,1,1,2,1,1,1,1,1,1,5,5,Kecenderungan Stres
+22–24,Perempuan,6,Kost / kontrakan,6 - 7 jam,1 - 2 kali,5,5,4,5,3,4,4,2,2,1,1,2,2,2,2,3,3,3,4,4,3,4,3,4,3,3,3,3,Kecenderungan Stres
+19–21,Perempuan,6,Bersama orang tua,5 - 6 jam,1 - 2 kali,3,3,2,4,3,4,3,3,3,2,2,2,1,2,1,1,1,1,1,2,1,3,2,3,2,2,2,2,Normal
+19–21,Perempuan,6,Kost / kontrakan,< 5 jam,Tidak pernah,1,4,3,5,2,5,5,3,4,4,5,4,4,4,3,5,5,5,3,5,5,2,5,5,3,4,3,5,Kecenderungan Stres
+22–24,Laki-laki,8,Bersama orang tua,< 5 jam,1 - 2 kali,2,5,5,3,3,3,5,1,3,1,2,2,1,1,1,1,2,1,1,1,1,1,1,1,3,1,1,1,Normal
+22–24,Laki-laki,8,Bersama orang tua,< 5 jam,1 - 2 kali,5,5,3,4,3,4,2,1,2,1,1,1,2,1,4,1,1,1,1,1,1,3,1,2,1,1,1,5,Normal
+19–21,Perempuan,6,Kost / kontrakan,< 5 jam,Tidak pernah,4,5,3,5,5,5,5,5,3,4,4,3,4,3,4,4,4,4,4,3,1,1,1,5,3,1,1,3,Kecenderungan Depresi
+19–21,Perempuan,4,Kost / kontrakan,5 - 6 jam,1 - 2 kali,4,4,3,3,3,1,3,3,2,1,1,1,2,1,2,2,1,3,2,2,2,3,2,4,3,3,2,3,Kecenderungan Stres
+19–21,Perempuan,6,Bersama orang tua,< 5 jam,1 - 2 kali,4,5,5,4,3,5,4,4,5,2,2,4,2,1,2,1,1,2,2,3,3,2,2,4,1,1,4,3,Kecenderungan Depresi
+< 19,Laki-laki,2,Bersama orang tua,< 5 jam,1 - 2 kali,3,4,4,3,4,3,3,4,2,1,2,2,1,2,3,1,1,2,1,3,1,2,3,3,3,2,1,5,Normal
+19–21,Perempuan,2,Kost / kontrakan,5 - 6 jam,1 - 2 kali,3,3,5,5,4,5,3,5,1,1,2,3,5,3,1,5,1,5,5,5,5,5,4,4,3,1,3,5,Kecenderungan Stres
+19–21,Laki-laki,2,Bersama orang tua,5 - 6 jam,1 - 2 kali,2,5,5,4,4,4,5,5,1,2,1,1,3,1,4,4,4,2,2,1,3,3,3,5,2,1,2,2,Kecenderungan Stres
+19–21,Laki-laki,2,Bersama orang tua,5 - 6 jam,Tidak pernah,4,4,5,3,4,4,4,5,3,5,4,4,5,3,5,5,5,5,4,4,5,4,4,5,5,5,5,5,Kecenderungan Depresi
+19–21,Perempuan,6,Kost / kontrakan,< 5 jam,1 - 2 kali,4,4,4,5,5,5,5,5,3,3,3,3,3,3,3,4,5,5,5,5,5,3,3,5,3,3,2,4,Normal
+22–24,Perempuan,6,Kost / kontrakan,6 - 7 jam,1 - 2 kali,4,4,2,3,5,3,4,3,2,2,3,2,3,1,1,1,1,2,1,3,2,2,2,3,2,2,2,4,Normal
+19–21,Perempuan,8,Bersama orang tua,6 - 7 jam,1 - 2 kali,3,5,4,3,3,5,5,5,3,5,4,5,3,2,5,4,1,5,4,4,4,4,5,5,5,5,4,4,Kecenderungan Stres
+19–21,Perempuan,6,Bersama orang tua,5 - 6 jam,1 - 2 kali,3,5,4,5,3,4,3,2,2,2,1,3,1,1,2,1,1,1,1,1,1,2,3,3,2,2,4,5,Normal
+19–21,Laki-laki,6,Bersama orang tua,5 - 6 jam,1 - 2 kali,4,3,3,4,4,2,4,3,4,3,3,3,3,3,4,3,2,3,3,3,3,3,4,3,3,3,3,3,Kecenderungan Kecemasan
+19–21,Laki-laki,8,Bersama orang tua,< 5 jam,1 - 2 kali,5,5,5,5,5,5,5,1,3,1,1,1,1,2,1,4,4,5,2,5,4,5,5,4,4,4,5,2,Kecenderungan Kecemasan
+19–21,Perempuan,2,Bersama orang tua,6 - 7 jam,Tidak pernah,5,5,5,5,5,3,3,5,3,4,2,2,1,4,2,5,1,3,3,1,3,2,1,5,4,2,5,4,Normal
+19–21,Perempuan,8,Bersama orang tua,5 - 6 jam,Tidak pernah,5,5,5,3,5,5,4,2,3,2,3,1,5,1,3,1,1,1,1,1,1,1,1,2,1,1,2,4,Kecenderungan Stres
+19–21,Perempuan,6,Kost / kontrakan,< 5 jam,1 - 2 kali,3,4,3,3,3,5,4,2,3,3,2,3,2,2,3,3,3,4,3,3,3,5,3,5,4,3,5,5,Kecenderungan Stres
+19–21,Perempuan,8,Bersama orang tua,5 - 6 jam,Tidak pernah,3,5,3,4,3,5,5,3,2,2,5,2,3,3,3,1,2,5,4,4,5,4,3,4,4,3,5,5,Kecenderungan Stres
+19–21,Perempuan,6,Kost / kontrakan,5 - 6 jam,1 - 2 kali,3,3,4,4,4,4,3,2,2,2,3,2,3,2,3,3,3,3,2,3,3,3,3,2,2,3,3,3,Kecenderungan Stres
+19–21,Laki-laki,6,Kost / kontrakan,6 - 7 jam,1 - 2 kali,4,4,5,5,4,5,5,4,5,4,4,3,3,3,2,1,1,2,2,4,1,1,1,2,1,1,2,1,Kecenderungan Stres
+19–21,Perempuan,2,Bersama orang tua,> 7 jam,1 - 2 kali,5,5,5,3,3,3,3,4,1,1,1,1,1,1,1,1,1,2,2,3,2,1,1,1,1,1,1,1,Normal
+19–21,Perempuan,4,Bersama orang tua,6 - 7 jam,Tidak pernah,3,5,5,5,4,4,4,4,4,4,5,5,5,1,3,2,2,5,2,3,3,5,4,3,3,3,2,5,Kecenderungan Stres
+19–21,Perempuan,6,Bersama orang tua,6 - 7 jam,1 - 2 kali,3,5,4,4,5,5,4,3,3,3,2,1,3,2,1,1,1,1,1,1,1,1,1,1,1,1,3,1,Normal
+19–21,Laki-laki,8,Bersama orang tua,6 - 7 jam,1 - 2 kali,5,5,5,5,5,5,5,3,3,3,3,3,3,2,2,4,3,3,3,3,3,4,3,3,3,3,3,3,Kecenderungan Depresi
+19–21,Perempuan,8,Bersama orang tua,> 7 jam,Tidak pernah,4,5,5,4,5,4,5,5,4,2,3,3,1,1,1,1,1,3,1,3,1,1,1,1,1,2,3,5,Kecenderungan Stres
+19–21,Perempuan,8,Bersama orang tua,< 5 jam,Tidak pernah,5,5,5,4,2,4,2,1,1,1,1,1,2,1,3,4,1,2,1,1,1,1,1,2,1,1,3,3,Normal
+19–21,Perempuan,4,Bersama orang tua,> 7 jam,1 - 2 kali,3,4,3,4,4,5,4,3,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,Kecenderungan Depresi
+22–24,Perempuan,8,Bersama orang tua,5 - 6 jam,Tidak pernah,4,3,3,4,5,5,5,4,4,3,3,3,2,2,2,2,3,4,3,3,2,3,3,3,3,3,4,4,Kecenderungan Stres
+22–24,Perempuan,> 8,Kost / kontrakan,5 - 6 jam,Tidak pernah,5,5,4,4,4,5,5,4,4,2,4,1,1,2,4,1,3,5,3,3,5,4,5,5,5,2,3,5,Kecenderungan Stres
+19–21,Laki-laki,6,Kost / kontrakan,< 5 jam,Tidak pernah,3,5,3,4,5,5,2,2,2,1,2,2,1,1,5,3,3,3,2,3,2,1,4,3,3,2,3,2,Kecenderungan Kecemasan
+19–21,Laki-laki,8,Bersama orang tua,< 5 jam,Tidak pernah,4,5,5,5,5,5,3,3,2,4,3,3,5,4,2,1,3,3,3,5,1,1,4,5,5,3,3,5,Kecenderungan Depresi
+22–24,Laki-laki,8,Bersama orang tua,6 - 7 jam,1 - 2 kali,3,3,2,2,1,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,4,4,Kecenderungan Kecemasan
+22–24,Perempuan,> 8,Kost / kontrakan,< 5 jam,3 - 4 kali,2,4,2,5,5,5,5,3,2,3,2,1,1,1,1,3,3,4,3,4,3,4,4,5,4,4,3,3,Kecenderungan Kecemasan
+19–21,Perempuan,6,Bersama orang tua,6 - 7 jam,Tidak pernah,3,4,3,3,3,4,4,3,3,2,2,3,3,3,2,2,2,2,3,2,2,3,3,2,3,2,2,2,Normal
+19–21,Perempuan,2,Kost / kontrakan,5 - 6 jam,Tidak pernah,2,2,4,3,4,5,4,3,3,2,2,3,4,2,2,3,3,5,2,4,3,3,3,3,3,3,3,3,Kecenderungan Stres
+19–21,Perempuan,2,Kost / kontrakan,5 - 6 jam,Tidak pernah,2,3,4,3,2,3,3,3,3,3,4,5,5,3,3,2,3,4,3,2,4,5,4,3,3,3,4,5,Kecenderungan Stres
+< 19,Perempuan,2,Kost / kontrakan,< 5 jam,Tidak pernah,3,4,4,3,3,5,5,3,3,3,3,2,5,4,2,3,4,5,4,4,5,5,4,4,3,3,2,5,Kecenderungan Stres
+19–21,Perempuan,2,Kost / kontrakan,5 - 6 jam,Tidak pernah,3,4,5,3,2,5,4,3,2,3,4,3,4,2,3,4,3,5,3,5,4,4,3,4,4,4,3,4,Kecenderungan Stres
+19–21,Perempuan,2,Bersama orang tua,> 7 jam,1 - 2 kali,2,4,5,2,3,5,2,3,2,2,2,2,4,2,2,3,3,5,1,5,4,1,2,4,3,2,2,1,Normal
+19–21,Laki-laki,6,Kost / kontrakan,< 5 jam,Tidak pernah,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,Kecenderungan Depresi
+< 19,Perempuan,2,Kost / kontrakan,5 - 6 jam,Tidak pernah,3,5,4,1,1,3,1,1,1,3,1,1,1,3,1,4,4,4,4,4,4,4,4,4,4,4,1,1,Kecenderungan Depresi
+19–21,Perempuan,8,Kost / kontrakan,< 5 jam,Tidak pernah,5,5,5,5,5,5,5,5,3,5,3,3,2,2,2,2,1,4,3,1,1,4,4,3,2,3,4,4,Kecenderungan Stres
+22–24,Laki-laki,6,Bersama orang tua,< 5 jam,1 - 2 kali,3,5,5,5,3,5,3,5,4,5,5,5,5,5,1,1,3,3,3,2,5,1,3,3,3,2,2,5,Kecenderungan Stres
+19–21,Perempuan,2,Bersama orang tua,5 - 6 jam,1 - 2 kali,4,5,4,3,5,5,3,2,2,2,1,2,2,3,3,2,1,3,1,2,2,3,2,1,1,2,4,4,Kecenderungan Kecemasan
+< 19,Perempuan,2,Bersama orang tua,5 - 6 jam,3 - 4 kali,4,4,5,2,4,4,2,2,2,2,1,1,1,1,1,1,3,4,2,2,2,2,2,2,2,2,2,2,Kecenderungan Kecemasan
+19–21,Laki-laki,4,Bersama orang tua,5 - 6 jam,Tidak pernah,2,5,5,4,4,5,3,4,4,2,2,4,2,2,5,5,3,5,3,5,4,4,4,4,5,3,5,5,Kecenderungan Stres
+19–21,Perempuan,4,Kost / kontrakan,5 - 6 jam,1 - 2 kali,4,3,3,2,3,2,4,3,3,2,2,2,1,2,3,2,3,3,2,3,2,3,3,3,2,3,3,4,Kecenderungan Stres
+19–21,Perempuan,4,Bersama orang tua,6 - 7 jam,Tidak pernah,5,5,3,5,4,5,5,1,3,3,5,3,1,3,4,4,5,5,5,5,5,5,5,5,5,5,5,5,Kecenderungan Kecemasan
+19–21,Laki-laki,4,Kost / kontrakan,6 - 7 jam,> 4 kali,4,5,3,3,4,4,3,4,1,1,1,4,4,1,3,1,1,4,3,3,2,4,2,5,2,2,4,4,Normal
+19–21,Perempuan,4,Bersama orang tua,5 - 6 jam,1 - 2 kali,5,5,5,5,3,4,2,3,3,3,4,2,1,1,1,3,3,5,5,5,5,2,4,4,2,4,3,5,Kecenderungan Stres
+19–21,Perempuan,4,Bersama orang tua,6 - 7 jam,3 - 4 kali,5,5,5,5,4,5,5,1,3,3,5,3,2,4,3,5,5,5,5,5,5,5,5,5,5,5,5,5,Kecenderungan Stres
+19–21,Laki-laki,4,Bersama orang tua,5 - 6 jam,Tidak pernah,3,3,3,4,5,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,Kecenderungan Depresi
+19–21,Laki-laki,4,Bersama orang tua,5 - 6 jam,1 - 2 kali,4,5,5,4,3,3,3,3,2,3,3,3,2,3,4,3,3,4,1,3,4,5,3,5,3,2,4,4,Kecenderungan Stres
+19–21,Perempuan,4,Kost / kontrakan,5 - 6 jam,1 - 2 kali,4,5,4,4,4,4,2,3,2,3,4,2,4,2,2,2,2,4,3,2,2,4,3,3,2,2,3,3,Normal
+19–21,Laki-laki,2,Bersama orang tua,5 - 6 jam,3 - 4 kali,3,2,4,3,2,3,4,4,1,2,2,2,2,2,4,2,2,3,2,2,4,4,2,4,2,2,2,4,Kecenderungan Depresi
+19–21,Laki-laki,6,Bersama orang tua,5 - 6 jam,1 - 2 kali,3,3,1,2,4,5,3,3,3,1,2,3,3,3,2,1,1,1,1,3,1,1,2,1,1,2,1,1,Normal
+19–21,Perempuan,4,Kost / kontrakan,6 - 7 jam,1 - 2 kali,4,4,4,4,4,3,5,3,3,3,3,3,3,3,3,3,3,4,4,3,4,4,3,4,4,5,4,5,Kecenderungan Stres
+< 19,Perempuan,4,Kost / kontrakan,6 - 7 jam,Tidak pernah,4,4,4,4,3,4,2,3,3,3,3,3,3,3,3,3,4,4,4,4,3,2,3,4,4,3,5,5,Normal
+19–21,Laki-laki,4,Kost / kontrakan,< 5 jam,1 - 2 kali,3,5,5,4,5,5,3,5,4,4,3,3,5,4,3,4,3,5,5,5,5,5,5,5,5,5,5,5,Kecenderungan Stres
+19–21,Perempuan,2,Bersama orang tua,6 - 7 jam,1 - 2 kali,2,3,5,5,5,5,5,2,1,1,1,1,5,2,1,2,4,3,1,3,1,3,1,1,2,3,5,5,Kecenderungan Stres
+19–21,Perempuan,4,Bersama orang tua,5 - 6 jam,Tidak pernah,5,5,4,4,3,5,4,1,1,1,2,1,3,1,3,3,1,5,3,3,4,4,4,3,1,1,1,3,Normal
+19–21,Perempuan,4,Bersama orang tua,5 - 6 jam,1 - 2 kali,4,5,4,5,4,5,5,3,3,3,4,3,3,3,4,3,3,5,4,5,5,4,5,4,4,5,4,4,Kecenderungan Stres
+19–21,Perempuan,4,Kost / kontrakan,< 5 jam,1 - 2 kali,2,4,4,5,5,5,5,3,3,3,3,3,1,1,3,4,3,2,3,3,3,2,3,2,3,3,3,4,Normal
+19–21,Laki-laki,8,Kost / kontrakan,5 - 6 jam,1 - 2 kali,5,5,5,5,5,5,5,5,5,5,5,5,4,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,Kecenderungan Stres
+19–21,Perempuan,2,Kost / kontrakan,> 7 jam,1 - 2 kali,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,Kecenderungan Depresi
+19–21,Laki-laki,4,Kost / kontrakan,< 5 jam,1 - 2 kali,2,5,4,2,2,5,4,3,3,3,3,4,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2,2,Kecenderungan Depresi
+19–21,Perempuan,4,Kost / kontrakan,6 - 7 jam,Tidak pernah,5,5,5,3,4,5,4,3,2,2,2,2,2,2,3,2,2,5,2,4,3,3,1,3,2,2,2,3,Kecenderungan Kecemasan
+19–21,Laki-laki,4,Kost / kontrakan,< 5 jam,Tidak pernah,4,4,4,4,3,5,4,4,3,3,3,5,5,3,4,4,3,5,3,5,4,4,5,4,5,5,3,4,Kecenderungan Stres
+19–21,Laki-laki,4,Kost / kontrakan,6 - 7 jam,1 - 2 kali,3,4,3,4,3,4,4,4,3,4,3,4,3,4,4,3,3,4,3,3,4,3,4,4,4,4,4,4,Kecenderungan Depresi
+19–21,Perempuan,4,Bersama orang tua,< 5 jam,1 - 2 kali,3,5,5,4,4,5,5,4,4,3,4,3,4,3,4,4,5,5,4,5,5,5,5,5,4,4,4,5,Kecenderungan Stres
+22–24,Perempuan,4,Bersama orang tua,6 - 7 jam,1 - 2 kali,3,5,5,4,3,3,5,3,4,3,3,2,2,2,5,1,1,4,1,1,1,3,2,5,3,4,4,3,Kecenderungan Stres
+19–21,Perempuan,4,Kost / kontrakan,< 5 jam,Tidak pernah,5,5,5,4,5,5,3,5,4,3,5,2,1,1,5,5,5,5,4,5,5,5,5,5,3,4,5,5,Kecenderungan Stres
+19–21,Laki-laki,4,Bersama orang tua,6 - 7 jam,1 - 2 kali,3,4,5,3,4,5,3,3,1,2,1,1,1,1,4,1,1,1,2,1,1,1,4,3,3,2,1,5,Kecenderungan Stres
+19–21,Perempuan,4,Kost / kontrakan,5 - 6 jam,Tidak pernah,5,3,4,4,3,5,5,4,3,3,4,4,4,3,5,4,4,4,4,3,3,3,3,4,3,5,5,5,Kecenderungan Stres
+19–21,Perempuan,4,Bersama orang tua,5 - 6 jam,1 - 2 kali,4,5,3,3,4,5,5,4,3,3,4,2,4,2,3,2,4,5,5,3,4,5,3,5,5,4,3,5,Kecenderungan Stres
+19–21,Laki-laki,4,Kost / kontrakan,5 - 6 jam,1 - 2 kali,3,5,5,4,4,5,4,1,1,1,1,1,4,1,3,2,2,5,1,1,1,4,2,3,1,1,4,4,Kecenderungan Stres
+19–21,Laki-laki,4,Bersama orang tua,6 - 7 jam,1 - 2 kali,4,4,5,2,4,4,4,4,3,1,1,3,1,1,3,1,1,2,1,1,1,2,1,2,1,2,2,1,Normal
+19–21,Perempuan,4,Kost / kontrakan,5 - 6 jam,1 - 2 kali,3,5,5,4,5,3,5,5,3,2,4,2,2,2,4,2,4,5,2,2,2,5,2,5,2,4,4,3,Kecenderungan Stres
+19–21,Laki-laki,4,Bersama orang tua,5 - 6 jam,1 - 2 kali,4,5,4,4,5,5,3,2,3,2,2,2,1,1,3,2,2,2,1,1,1,1,2,3,3,2,3,4,Normal
+19–21,Perempuan,4,Bersama orang tua,5 - 6 jam,Tidak pernah,5,5,5,5,3,2,3,1,2,1,1,3,1,1,4,4,5,5,1,1,1,5,3,5,4,2,4,3,Kecenderungan Stres
+19–21,Perempuan,8,Kost / kontrakan,5 - 6 jam,1 - 2 kali,3,4,3,3,4,4,5,1,1,1,3,1,1,1,1,1,1,3,1,1,3,5,3,3,2,2,5,5,Kecenderungan Stres
+19–21,Perempuan,4,Bersama orang tua,5 - 6 jam,1 - 2 kali,4,4,3,5,5,5,4,3,3,4,3,2,3,3,4,3,4,5,3,5,4,4,4,3,3,3,3,5,Kecenderungan Stres
+19–21,Perempuan,4,Kost / kontrakan,5 - 6 jam,1 - 2 kali,5,5,5,5,4,5,4,3,3,4,4,3,4,4,2,4,1,5,5,3,4,3,5,5,5,5,5,5,Kecenderungan Stres
+< 19,Perempuan,4,Kost / kontrakan,< 5 jam,Tidak pernah,5,5,3,5,5,3,3,2,3,3,1,1,2,3,4,3,4,3,3,3,3,3,5,5,5,5,5,5,Kecenderungan Stres
+22–24,Laki-laki,6,Kost / kontrakan,5 - 6 jam,Tidak pernah,3,5,5,3,4,4,4,2,2,3,1,3,3,3,3,1,3,3,4,3,3,3,3,3,3,3,3,3,Kecenderungan Kecemasan
+19–21,Perempuan,4,Kost / kontrakan,5 - 6 jam,1 - 2 kali,3,4,4,2,3,3,3,4,3,3,3,3,3,3,3,2,3,3,3,3,3,3,3,3,3,3,3,3,Kecenderungan Kecemasan
+19–21,Perempuan,6,Bersama orang tua,< 5 jam,Tidak pernah,5,5,1,4,5,5,3,5,3,3,4,5,3,4,3,5,3,4,2,3,4,5,4,3,4,3,4,3,Kecenderungan Stres
+19–21,Perempuan,4,Bersama orang tua,< 5 jam,1 - 2 kali,5,5,5,5,3,5,2,2,5,4,5,2,1,1,3,2,1,5,2,1,3,5,5,5,5,5,5,5,Kecenderungan Stres
+19–21,Perempuan,4,Bersama orang tua,6 - 7 jam,Tidak pernah,5,5,5,3,3,3,5,1,2,1,1,1,1,1,1,1,2,1,1,2,2,1,2,3,1,2,2,5,Normal
+19–21,Laki-laki,4,Bersama orang tua,< 5 jam,Tidak pernah,3,5,3,4,4,5,3,3,3,2,2,3,2,1,4,3,2,4,3,2,4,3,3,3,4,3,2,3,Kecenderungan Stres
+19–21,Perempuan,6,Kost / kontrakan,> 7 jam,Tidak pernah,3,3,2,3,3,3,3,2,2,2,2,2,2,1,3,2,4,4,4,4,5,3,5,5,4,3,4,5,Normal
+19–21,Perempuan,4,Kost / kontrakan,5 - 6 jam,1 - 2 kali,3,4,4,4,5,4,5,2,3,2,4,3,2,2,4,2,2,4,5,2,3,2,3,5,3,3,3,5,Kecenderungan Stres
+22–24,Perempuan,6,Kost / kontrakan,> 7 jam,Tidak pernah,5,5,3,3,2,5,5,2,3,3,3,2,2,2,3,2,3,4,3,3,3,1,2,3,3,2,2,2,Kecenderungan Kecemasan
+< 19,Perempuan,4,Kost / kontrakan,5 - 6 jam,Tidak pernah,3,5,4,3,5,4,2,1,1,1,3,1,2,2,1,1,2,3,2,5,4,3,3,3,3,3,2,3,Normal
+19–21,Perempuan,6,Kost / kontrakan,> 7 jam,Tidak pernah,5,5,5,3,3,4,5,3,3,3,3,3,2,3,3,3,4,5,2,4,3,3,3,5,3,2,5,5,Normal
+19–21,Perempuan,4,Bersama orang tua,< 5 jam,Tidak pernah,2,3,3,4,3,4,3,5,4,4,5,3,4,4,4,5,4,5,4,4,4,5,4,5,4,4,4,4,Kecenderungan Stres
+19–21,Perempuan,4,Kost / kontrakan,5 - 6 jam,1 - 2 kali,3,5,4,3,4,5,5,2,2,2,3,2,4,2,2,2,2,4,2,2,4,4,4,2,2,4,3,5,Kecenderungan Stres
+19–21,Laki-laki,4,Bersama orang tua,6 - 7 jam,> 4 kali,4,3,2,5,4,5,4,4,3,3,4,4,4,4,4,3,3,5,4,4,3,4,3,4,4,4,4,4,Kecenderungan Kecemasan
+19–21,Perempuan,4,Kost / kontrakan,5 - 6 jam,1 - 2 kali,5,5,5,5,5,5,5,1,1,3,4,1,3,2,1,3,1,4,1,1,1,1,1,1,1,1,3,5,Normal
+19–21,Laki-laki,4,Kost / kontrakan,< 5 jam,Tidak pernah,3,5,5,4,5,5,5,3,5,5,5,4,2,1,2,1,4,5,4,3,3,3,3,4,4,4,4,5,Kecenderungan Stres
+19–21,Perempuan,4,Bersama orang tua,6 - 7 jam,1 - 2 kali,4,4,5,3,4,5,4,3,2,2,2,2,3,2,2,3,3,4,2,3,4,2,2,3,2,2,2,4,Kecenderungan Stres
+19–21,Perempuan,4,Kost / kontrakan,5 - 6 jam,Tidak pernah,5,5,5,3,4,4,4,3,3,3,3,3,2,2,2,3,3,5,3,3,3,2,3,3,2,2,2,3,Kecenderungan Kecemasan
+19–21,Perempuan,4,Bersama orang tua,5 - 6 jam,Tidak pernah,4,5,5,5,5,5,4,3,4,3,3,3,3,2,3,3,3,3,2,4,4,3,3,3,4,4,3,5,Kecenderungan Stres
+19–21,Laki-laki,4,Kost / kontrakan,> 7 jam,1 - 2 kali,1,3,3,3,4,5,3,5,5,5,5,5,4,3,2,2,1,5,5,4,4,2,3,5,4,3,1,3,Kecenderungan Stres
+19–21,Perempuan,4,Bersama orang tua,< 5 jam,Tidak pernah,5,5,5,5,5,5,5,5,5,5,5,4,5,4,5,5,5,5,4,5,5,5,5,5,5,5,5,5,Kecenderungan Stres
+19–21,Laki-laki,4,Bersama orang tua,5 - 6 jam,3 - 4 kali,3,4,5,5,1,4,3,3,3,3,4,3,3,3,3,3,4,5,4,3,3,3,5,3,3,3,3,3,Kecenderungan Kecemasan
+22–24,Laki-laki,6,Kost / kontrakan,< 5 jam,> 4 kali,3,2,3,3,3,3,4,4,3,3,1,4,4,2,1,2,2,2,2,2,4,2,3,2,2,3,3,3,Kecenderungan Depresi
+19–21,Perempuan,4,Kost / kontrakan,6 - 7 jam,1 - 2 kali,4,4,3,5,5,5,4,4,4,4,5,4,5,3,4,3,4,5,4,5,4,5,4,5,5,5,4,5,Kecenderungan Stres
+19–21,Perempuan,4,Bersama orang tua,6 - 7 jam,Tidak pernah,2,3,2,2,2,3,4,2,2,2,2,3,4,3,1,1,5,2,3,4,3,3,2,2,2,4,2,1,Kecenderungan Stres
+19–21,Perempuan,4,Kost / kontrakan,6 - 7 jam,Tidak pernah,1,4,2,1,2,1,2,4,4,2,4,4,4,2,2,4,4,4,4,4,4,4,4,4,4,4,4,4,Kecenderungan Stres
+19–21,Perempuan,4,Bersama orang tua,6 - 7 jam,3 - 4 kali,4,5,5,4,5,4,5,4,2,2,3,3,3,4,4,4,4,5,4,4,3,3,4,4,4,3,4,5,Kecenderungan Depresi
+19–21,Laki-laki,6,Bersama orang tua,< 5 jam,1 - 2 kali,4,4,5,5,5,5,5,3,4,3,2,2,1,1,3,3,3,5,4,4,4,3,4,4,3,3,5,3,Kecenderungan Stres
+19–21,Perempuan,4,Kost / kontrakan,5 - 6 jam,1 - 2 kali,2,4,4,4,4,5,4,1,1,1,1,1,1,1,2,2,3,4,2,4,3,4,4,4,3,3,4,4,Kecenderungan Stres
+19–21,Laki-laki,4,Bersama orang tua,5 - 6 jam,> 4 kali,3,3,3,4,3,4,3,4,3,3,4,5,5,5,1,1,1,5,4,1,1,4,3,3,3,3,2,3,Kecenderungan Depresi
+22–24,Perempuan,> 8,Bersama orang tua,5 - 6 jam,1 - 2 kali,3,4,4,4,4,3,4,3,3,3,3,3,3,3,3,3,2,3,2,2,3,3,3,3,3,3,3,3,Kecenderungan Stres
+19–21,Perempuan,4,Bersama orang tua,6 - 7 jam,1 - 2 kali,3,4,4,4,4,5,3,3,3,2,3,2,3,2,2,3,2,4,3,3,4,5,3,4,4,3,4,4,Kecenderungan Stres
+19–21,Perempuan,4,Bersama orang tua,< 5 jam,Tidak pernah,3,5,5,4,3,5,4,3,2,2,1,1,1,1,2,1,2,3,2,3,1,2,2,3,1,1,1,2,Kecenderungan Stres
+< 19,Perempuan,2,Kost / kontrakan,6 - 7 jam,1 - 2 kali,3,3,4,3,3,4,2,2,2,2,2,2,2,3,2,2,3,3,2,2,2,2,2,3,2,2,2,3,Normal
+19–21,Perempuan,2,Bersama orang tua,5 - 6 jam,Tidak pernah,5,5,5,4,4,3,3,2,2,4,3,3,3,4,1,1,5,4,3,5,4,2,4,3,5,3,2,5,Kecenderungan Depresi
+< 19,Laki-laki,2,Bersama orang tua,< 5 jam,1 - 2 kali,3,3,3,3,3,3,3,4,3,2,2,2,2,2,2,2,2,1,1,1,1,1,1,1,1,1,2,1,Normal
+< 19,Laki-laki,2,Bersama orang tua,6 - 7 jam,1 - 2 kali,1,3,1,3,3,4,3,4,4,4,1,4,4,3,3,3,4,4,3,4,3,4,3,4,3,3,3,3,Normal
+19–21,Laki-laki,2,Kost / kontrakan,5 - 6 jam,1 - 2 kali,3,4,5,3,4,5,5,5,5,5,5,5,5,4,5,5,5,5,3,5,5,3,3,5,2,5,5,5,Kecenderungan Kecemasan
+< 19,Laki-laki,2,Kost / kontrakan,5 - 6 jam,1 - 2 kali,3,4,3,4,4,4,1,3,3,3,2,3,2,2,1,1,1,4,2,2,1,2,3,2,2,1,3,4,Normal
+19–21,Perempuan,4,Kost / kontrakan,6 - 7 jam,Tidak pernah,2,3,4,4,2,2,4,3,3,4,3,2,4,2,3,3,3,5,4,3,4,4,3,4,3,3,4,4,Kecenderungan Stres
+19–21,Perempuan,4,Bersama orang tua,> 7 jam,1 - 2 kali,5,5,5,5,5,5,5,3,1,1,2,2,2,1,3,1,4,5,1,5,5,5,3,5,2,4,4,5,Kecenderungan Kecemasan
+< 19,Laki-laki,2,Bersama orang tua,5 - 6 jam,Tidak pernah,5,5,5,3,3,3,3,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,Normal
+19–21,Perempuan,2,Bersama orang tua,6 - 7 jam,1 - 2 kali,3,2,4,3,3,2,2,1,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,1,2,2,3,Normal
+19–21,Laki-laki,6,Bersama orang tua,> 7 jam,3 - 4 kali,1,4,5,4,2,5,3,2,2,2,2,4,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,Normal
+19–21,Laki-laki,2,Bersama orang tua,< 5 jam,Tidak pernah,2,4,3,2,1,4,3,2,1,1,3,3,1,1,4,3,1,1,1,3,3,4,4,2,3,3,3,4,Kecenderungan Stres
+19–21,Perempuan,4,Kost / kontrakan,5 - 6 jam,Tidak pernah,1,5,2,2,4,5,5,2,2,2,3,2,2,1,1,1,1,1,1,2,2,1,1,2,2,1,1,4,Kecenderungan Stres
+19–21,Laki-laki,8,Kost / kontrakan,6 - 7 jam,Tidak pernah,3,4,5,5,4,4,4,5,3,3,3,4,4,5,4,4,3,3,3,3,4,5,4,4,4,4,5,4,Kecenderungan Depresi
+22–24,Laki-laki,8,Bersama orang tua,6 - 7 jam,1 - 2 kali,4,5,5,3,5,5,5,2,3,3,1,1,1,1,3,1,1,1,2,4,1,1,3,4,2,3,1,5,Kecenderungan Stres
+19–21,Perempuan,2,Bersama orang tua,5 - 6 jam,1 - 2 kali,5,4,5,3,4,5,3,3,3,2,3,1,5,3,3,2,3,5,3,3,3,3,2,2,3,3,4,3,Kecenderungan Stres
+19–21,Laki-laki,6,Kost / kontrakan,> 7 jam,1 - 2 kali,4,4,4,4,4,5,5,5,4,1,1,1,2,1,4,4,2,3,1,1,1,4,3,3,1,1,1,4,Kecenderungan Stres
+19–21,Perempuan,6,Bersama orang tua,6 - 7 jam,1 - 2 kali,4,5,4,4,3,4,4,2,2,2,1,1,2,1,2,3,1,2,1,1,2,4,2,4,3,3,2,4,Normal
+19–21,Laki-laki,6,Kost / kontrakan,< 5 jam,Tidak pernah,4,5,5,4,4,4,3,2,2,2,2,2,2,2,2,2,2,2,1,1,1,2,1,3,1,1,1,3,Normal
+19–21,Perempuan,6,Bersama orang tua,6 - 7 jam,> 4 kali,4,5,5,5,4,5,5,2,1,1,3,1,1,1,1,1,1,1,2,3,2,3,2,5,1,3,5,5,Normal
+< 19,Perempuan,2,Bersama orang tua,5 - 6 jam,1 - 2 kali,2,4,4,2,4,4,2,2,2,2,2,2,1,1,2,2,3,4,2,4,2,2,2,2,2,2,2,4,Normal
+< 19,Laki-laki,4,Kost / kontrakan,6 - 7 jam,> 4 kali,3,3,4,4,2,5,4,3,3,2,4,5,5,2,2,3,2,3,3,4,3,2,4,3,2,3,3,5,Kecenderungan Kecemasan
+19–21,Laki-laki,2,Bersama orang tua,5 - 6 jam,1 - 2 kali,4,4,3,3,4,4,4,3,3,3,3,2,2,2,3,4,4,4,3,3,3,3,3,3,3,3,3,4,Kecenderungan Stres
+< 19,Laki-laki,2,Bersama orang tua,< 5 jam,1 - 2 kali,3,2,2,3,4,3,3,2,1,2,2,2,2,2,2,2,2,2,2,2,2,3,2,1,1,1,2,2,Normal
+< 19,Laki-laki,2,Bersama orang tua,< 5 jam,1 - 2 kali,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,Kecenderungan Depresi
+< 19,Perempuan,2,Kost / kontrakan,5 - 6 jam,Tidak pernah,2,4,5,3,3,4,3,2,4,4,3,3,3,3,2,2,4,4,4,4,4,3,4,4,4,3,3,3,Kecenderungan Kecemasan
+19–21,Perempuan,2,Kost / kontrakan,5 - 6 jam,Tidak pernah,4,5,3,4,3,5,4,2,3,2,1,2,3,1,1,3,2,5,2,4,3,2,3,2,3,2,4,4,Kecenderungan Stres
+19–21,Perempuan,2,Bersama orang tua,6 - 7 jam,Tidak pernah,2,4,5,3,3,4,3,2,5,4,3,3,4,3,3,4,4,4,4,5,5,5,5,5,4,5,4,4,Kecenderungan Stres
+19–21,Laki-laki,2,Bersama orang tua,< 5 jam,1 - 2 kali,3,5,5,3,5,4,5,3,4,5,5,3,1,5,1,1,1,1,1,1,3,1,5,1,3,4,5,4,Normal
+19–21,Laki-laki,2,Kost / kontrakan,5 - 6 jam,1 - 2 kali,3,4,4,5,5,4,5,4,5,4,5,4,5,4,5,4,5,4,5,4,5,4,5,4,5,4,5,4,Kecenderungan Kecemasan
+19–21,Perempuan,2,Bersama orang tua,5 - 6 jam,3 - 4 kali,2,2,1,3,3,5,3,1,2,3,1,2,3,2,1,2,1,3,2,2,1,2,1,1,1,1,1,1,Normal
+< 19,Laki-laki,2,Kost / kontrakan,< 5 jam,1 - 2 kali,3,4,5,5,5,5,4,1,5,3,3,3,2,1,1,1,1,5,4,3,1,1,4,5,3,3,5,5,Kecenderungan Stres
+19–21,Perempuan,2,Bersama orang tua,6 - 7 jam,Tidak pernah,3,4,3,3,4,5,3,4,3,3,4,3,4,2,3,5,4,5,3,3,4,2,3,4,3,3,4,3,Normal
+19–21,Perempuan,2,Bersama orang tua,5 - 6 jam,1 - 2 kali,3,4,3,5,5,3,5,3,2,3,4,2,4,4,5,4,5,5,1,3,5,4,3,3,4,2,3,4,Kecenderungan Stres
+19–21,Perempuan,2,Bersama orang tua,5 - 6 jam,1 - 2 kali,5,5,1,5,5,5,5,1,1,1,5,1,5,1,1,1,5,5,5,3,5,5,3,5,1,1,1,5,Kecenderungan Kecemasan
+< 19,Laki-laki,2,Kost / kontrakan,< 5 jam,1 - 2 kali,5,5,5,4,4,5,5,1,1,1,1,1,1,1,3,1,1,3,1,2,1,1,1,2,1,1,1,3,Normal
+< 19,Laki-laki,2,Kost / kontrakan,5 - 6 jam,1 - 2 kali,3,4,4,3,3,4,3,3,3,3,3,3,3,3,2,3,3,3,3,3,3,3,3,4,3,3,3,3,Kecenderungan Stres
+< 19,Perempuan,2,Bersama orang tua,5 - 6 jam,1 - 2 kali,5,5,2,3,3,4,3,5,1,1,3,1,4,3,1,2,3,5,2,3,5,3,5,3,2,2,1,4,Kecenderungan Stres
+19–21,Laki-laki,2,Kost / kontrakan,> 7 jam,1 - 2 kali,3,5,3,3,3,3,2,3,4,4,4,3,3,2,2,3,1,1,3,3,3,4,3,3,3,3,3,2,Normal
+< 19,Perempuan,2,Bersama orang tua,< 5 jam,Tidak pernah,5,5,5,3,5,5,5,2,1,1,1,1,1,1,1,1,1,2,1,2,1,3,1,1,1,1,1,4,Normal
+< 19,Laki-laki,2,Kost / kontrakan,5 - 6 jam,3 - 4 kali,4,5,3,5,5,5,5,3,3,5,1,1,5,5,3,1,1,3,1,5,5,4,5,1,1,5,5,5,Normal
+19–21,Perempuan,2,Kost / kontrakan,5 - 6 jam,1 - 2 kali,3,4,3,3,2,3,4,2,2,2,2,2,2,2,1,4,4,5,3,3,2,3,2,4,3,2,4,4,Kecenderungan Stres
+< 19,Laki-laki,2,Kost / kontrakan,5 - 6 jam,1 - 2 kali,2,4,1,3,2,3,3,3,2,2,2,2,1,2,1,1,1,4,2,2,1,3,2,2,2,2,2,3,Kecenderungan Stres
+19–21,Perempuan,2,Bersama orang tua,5 - 6 jam,1 - 2 kali,2,4,4,5,5,5,5,3,4,3,4,4,3,2,4,4,3,3,2,3,2,5,4,5,3,3,5,4,Normal
+19–21,Laki-laki,2,Bersama orang tua,< 5 jam,> 4 kali,3,2,1,1,5,5,5,5,1,3,1,1,1,1,1,1,3,1,1,1,1,1,1,1,1,1,1,1,Normal
+19–21,Laki-laki,2,Bersama orang tua,< 5 jam,1 - 2 kali,4,3,5,3,3,4,5,3,4,3,3,4,3,3,4,3,4,4,4,4,5,3,3,4,4,4,3,4,Kecenderungan Stres
+19–21,Laki-laki,2,Kost / kontrakan,5 - 6 jam,1 - 2 kali,3,3,4,4,4,4,3,2,2,2,3,1,3,1,1,1,1,2,1,1,3,3,2,3,2,2,2,4,Normal
+19–21,Perempuan,2,Kost / kontrakan,6 - 7 jam,Tidak pernah,2,3,3,3,3,4,5,5,3,2,3,2,1,1,4,3,4,3,3,4,3,4,3,3,3,3,4,4,Kecenderungan Stres
+19–21,Laki-laki,2,Bersama orang tua,5 - 6 jam,1 - 2 kali,3,5,5,5,5,2,5,2,2,2,2,2,2,2,2,2,1,1,1,1,1,1,1,4,2,2,2,2,Normal
+< 19,Laki-laki,2,Bersama orang tua,6 - 7 jam,> 4 kali,4,5,5,5,3,4,5,1,1,1,1,1,2,1,2,1,1,5,1,5,1,2,1,1,1,1,2,5,Normal
+19–21,Perempuan,2,Bersama orang tua,6 - 7 jam,1 - 2 kali,5,4,4,5,4,5,3,2,3,2,3,3,3,3,1,2,2,4,1,3,5,4,5,2,3,3,3,5,Kecenderungan Stres
+< 19,Perempuan,2,Bersama orang tua,< 5 jam,1 - 2 kali,3,4,2,5,5,5,4,3,4,2,3,3,2,2,2,2,3,5,2,2,2,2,3,3,2,2,2,5,Kecenderungan Depresi
+< 19,Laki-laki,2,Kost / kontrakan,5 - 6 jam,1 - 2 kali,4,4,2,3,2,2,2,2,2,2,2,2,2,2,2,1,2,2,2,2,2,2,2,2,2,1,1,3,Kecenderungan Kecemasan
+19–21,Laki-laki,2,Bersama orang tua,5 - 6 jam,1 - 2 kali,4,4,4,3,4,4,4,3,2,2,2,2,2,2,2,2,3,3,2,2,3,4,3,3,2,2,2,3,Normal
+< 19,Perempuan,2,Bersama orang tua,6 - 7 jam,1 - 2 kali,2,4,5,4,5,3,5,3,2,4,4,5,3,2,2,2,2,5,5,3,5,5,4,3,3,5,4,5,Kecenderungan Stres
+< 19,Perempuan,2,Kost / kontrakan,5 - 6 jam,Tidak pernah,3,3,3,4,5,4,4,3,4,4,4,3,5,3,2,2,3,4,4,4,5,3,5,3,4,4,4,4,Kecenderungan Stres
+19–21,Laki-laki,2,Bersama orang tua,5 - 6 jam,3 - 4 kali,4,5,5,3,4,4,5,1,1,3,4,2,3,3,4,3,4,4,3,3,4,4,4,4,4,2,3,5,Kecenderungan Stres
+< 19,Laki-laki,8,Kost / kontrakan,> 7 jam,Tidak pernah,4,4,3,4,1,5,4,2,1,1,1,2,5,5,1,1,3,3,3,1,1,5,5,1,1,1,1,4,Kecenderungan Stres
+< 19,Perempuan,2,Kost / kontrakan,6 - 7 jam,1 - 2 kali,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,Kecenderungan Depresi
+19–21,Perempuan,2,Bersama orang tua,5 - 6 jam,1 - 2 kali,3,4,2,4,4,5,5,1,1,1,1,1,2,1,3,1,1,3,1,1,2,1,1,3,1,1,1,3,Kecenderungan Stres
+19–21,Perempuan,2,Bersama orang tua,6 - 7 jam,1 - 2 kali,3,3,2,3,4,4,4,2,2,2,2,2,2,2,2,1,1,2,2,3,3,2,2,2,2,2,2,3,Normal
+< 19,Laki-laki,2,Bersama orang tua,6 - 7 jam,> 4 kali,5,5,1,3,3,1,3,3,3,1,1,1,5,1,1,1,1,1,1,3,1,1,1,3,1,1,5,3,Normal
+19–21,Laki-laki,2,Bersama orang tua,< 5 jam,Tidak pernah,3,3,5,5,5,5,5,5,3,4,5,2,5,2,3,4,5,5,3,5,5,1,5,5,3,2,5,3,Kecenderungan Depresi
+19–21,Laki-laki,2,Bersama orang tua,< 5 jam,3 - 4 kali,5,5,5,3,3,5,4,1,2,1,1,4,3,2,4,4,2,4,1,2,1,4,4,4,4,3,1,5,Kecenderungan Kecemasan
+< 19,Perempuan,2,Kost / kontrakan,6 - 7 jam,1 - 2 kali,3,2,3,4,3,4,4,4,3,3,3,3,3,3,3,4,4,4,4,4,4,5,5,4,3,3,4,3,Kecenderungan Depresi
+19–21,Perempuan,2,Bersama orang tua,5 - 6 jam,1 - 2 kali,3,4,2,3,3,4,3,3,3,3,3,3,2,2,2,3,3,4,3,2,3,2,3,3,3,3,2,3,Kecenderungan Stres
+19–21,Laki-laki,2,Bersama orang tua,5 - 6 jam,1 - 2 kali,4,4,2,2,3,3,3,2,2,2,1,1,2,1,1,1,1,2,1,2,2,2,1,2,1,1,2,3,Normal
+< 19,Perempuan,2,Kost / kontrakan,5 - 6 jam,Tidak pernah,3,3,2,3,3,3,2,3,2,2,2,2,3,2,3,2,3,3,2,3,3,3,2,3,3,3,2,3,Normal
+19–21,Perempuan,2,Bersama orang tua,5 - 6 jam,1 - 2 kali,5,5,5,4,4,5,5,5,3,3,3,3,3,3,3,3,3,3,3,3,3,5,3,3,3,3,3,3,Normal
+< 19,Perempuan,2,Kost / kontrakan,5 - 6 jam,1 - 2 kali,3,4,1,2,3,4,5,3,3,3,3,3,5,2,4,2,2,5,2,3,2,3,4,3,3,3,4,3,Normal
+19–21,Laki-laki,2,Kost / kontrakan,5 - 6 jam,Tidak pernah,4,5,4,4,4,4,3,3,2,2,2,2,2,2,3,2,2,4,3,2,3,2,3,3,3,4,2,3,Normal
+< 19,Laki-laki,2,Kost / kontrakan,6 - 7 jam,1 - 2 kali,4,5,4,4,4,4,4,4,3,4,4,4,4,4,4,4,4,4,4,4,4,4,4,3,3,3,4,4,Kecenderungan Stres
+19–21,Laki-laki,2,Bersama orang tua,5 - 6 jam,1 - 2 kali,4,5,3,3,4,3,2,3,1,2,2,2,1,2,2,1,2,2,2,2,2,3,4,2,1,2,2,4,Kecenderungan Stres
+< 19,Perempuan,2,Bersama orang tua,< 5 jam,Tidak pernah,3,4,4,3,5,5,3,2,2,2,2,2,2,2,3,3,4,5,3,3,2,4,2,3,3,2,2,4,Normal
+< 19,Laki-laki,2,Bersama orang tua,< 5 jam,1 - 2 kali,3,4,4,4,4,2,4,2,2,1,1,1,1,1,1,1,1,3,1,1,4,1,1,3,1,2,3,5,Normal
+< 19,Laki-laki,2,Bersama orang tua,< 5 jam,1 - 2 kali,3,3,3,3,3,3,4,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,2,2,Normal
+< 19,Perempuan,2,Kost / kontrakan,< 5 jam,1 - 2 kali,3,4,4,5,5,1,1,1,1,1,1,1,1,1,1,1,1,4,1,1,4,1,1,2,1,1,2,1,Kecenderungan Stres
+< 19,Laki-laki,2,Kost / kontrakan,5 - 6 jam,1 - 2 kali,4,5,3,4,4,5,5,4,4,4,4,2,4,3,3,3,3,4,3,3,3,3,3,3,3,3,3,4,Kecenderungan Kecemasan
+< 19,Perempuan,2,Bersama orang tua,6 - 7 jam,1 - 2 kali,3,4,4,3,4,4,4,3,2,2,3,2,3,3,2,3,2,5,3,3,3,3,3,3,3,3,3,4,Normal
+< 19,Laki-laki,2,Bersama orang tua,5 - 6 jam,3 - 4 kali,4,4,4,3,3,4,4,3,4,4,5,2,4,2,2,2,1,4,2,3,4,3,4,3,3,4,2,4,Normal
+< 19,Perempuan,2,Kost / kontrakan,< 5 jam,1 - 2 kali,3,3,2,3,4,4,3,3,3,3,3,3,3,4,4,4,4,4,2,2,3,3,2,3,3,3,2,5,Kecenderungan Stres
+19–21,Perempuan,2,Bersama orang tua,5 - 6 jam,1 - 2 kali,3,3,3,3,3,3,3,3,3,3,4,3,4,3,3,3,3,3,3,3,3,4,3,4,3,3,3,4,Kecenderungan Stres
+< 19,Perempuan,2,Bersama orang tua,< 5 jam,1 - 2 kali,2,4,2,2,2,2,2,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,Kecenderungan Depresi
+< 19,Perempuan,2,Bersama orang tua,5 - 6 jam,1 - 2 kali,5,5,3,4,5,5,5,1,1,1,1,1,1,1,1,1,1,3,1,1,1,3,1,2,1,1,1,4,Normal
+19–21,Laki-laki,2,Bersama orang tua,6 - 7 jam,1 - 2 kali,2,2,4,3,3,4,3,3,3,2,2,2,2,4,2,2,1,1,1,1,1,1,1,1,1,2,2,2,Kecenderungan Kecemasan
+< 19,Perempuan,2,Kost / kontrakan,5 - 6 jam,1 - 2 kali,3,4,4,5,4,5,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,Normal
+22–24,Laki-laki,2,Bersama orang tua,5 - 6 jam,1 - 2 kali,4,3,3,4,5,5,3,1,1,1,1,1,1,1,1,1,1,1,1,2,2,3,3,3,2,1,1,3,Normal
+19–21,Perempuan,2,Bersama orang tua,5 - 6 jam,Tidak pernah,3,3,4,4,3,4,3,3,2,3,2,2,4,2,2,2,2,4,2,3,4,3,3,3,2,3,5,5,Kecenderungan Stres
+< 19,Perempuan,2,Kost / kontrakan,5 - 6 jam,Tidak pernah,2,3,3,3,5,5,4,3,2,2,1,1,1,1,1,1,1,3,1,1,1,1,1,1,1,1,1,1,Normal
+19–21,Laki-laki,2,Bersama orang tua,< 5 jam,1 - 2 kali,5,5,4,4,5,5,2,1,1,1,1,1,1,1,3,1,1,3,1,3,1,4,1,4,1,1,1,3,Normal
+19–21,Perempuan,2,Kost / kontrakan,5 - 6 jam,Tidak pernah,3,5,5,5,3,2,2,3,3,3,3,2,3,1,2,4,5,4,3,3,4,2,4,3,3,3,4,5,Kecenderungan Kecemasan
+19–21,Perempuan,2,Kost / kontrakan,5 - 6 jam,1 - 2 kali,3,5,5,5,5,5,4,3,3,2,5,3,4,2,4,5,5,5,4,4,4,5,5,5,3,3,5,5,Kecenderungan Stres
+19–21,Perempuan,2,Kost / kontrakan,5 - 6 jam,1 - 2 kali,2,3,4,3,5,5,4,3,4,3,3,3,2,2,2,2,4,5,4,4,4,4,4,3,4,3,4,5,Kecenderungan Kecemasan
+19–21,Perempuan,2,Bersama orang tua,5 - 6 jam,3 - 4 kali,3,5,2,3,3,2,2,3,3,3,2,3,3,2,2,3,1,2,2,2,2,3,3,3,3,3,3,3,Normal
+< 19,Perempuan,2,Bersama orang tua,6 - 7 jam,> 4 kali,3,4,4,3,4,3,3,3,4,4,3,3,3,3,3,3,4,4,3,4,4,4,3,4,4,3,4,4,Kecenderungan Stres
+< 19,Laki-laki,2,Kost / kontrakan,< 5 jam,1 - 2 kali,2,4,4,4,3,2,4,2,4,4,2,4,4,4,4,4,4,4,4,3,4,4,4,3,3,3,2,4,Kecenderungan Depresi
+19–21,Perempuan,2,Bersama orang tua,> 7 jam,Tidak pernah,2,4,5,3,3,4,4,3,4,4,3,3,4,2,2,4,4,5,2,4,4,4,3,4,3,3,4,3,Kecenderungan Kecemasan
+< 19,Perempuan,2,Bersama orang tua,5 - 6 jam,1 - 2 kali,5,5,4,4,4,5,4,5,4,4,4,4,5,5,5,4,4,4,5,5,5,5,4,4,4,4,5,5,Kecenderungan Stres
+19–21,Perempuan,2,Bersama orang tua,6 - 7 jam,1 - 2 kali,3,5,5,5,5,5,5,5,3,1,3,1,4,1,1,3,4,4,3,4,4,5,5,5,3,4,5,5,Kecenderungan Stres
+< 19,Laki-laki,2,Bersama orang tua,5 - 6 jam,> 4 kali,3,4,5,3,5,2,3,1,1,1,1,1,1,1,1,1,1,3,1,1,1,3,3,3,3,3,4,4,Normal
+< 19,Laki-laki,2,Bersama orang tua,< 5 jam,1 - 2 kali,2,5,3,2,2,2,2,4,4,2,2,3,1,2,2,3,3,2,3,3,4,2,3,3,2,3,3,4,Kecenderungan Kecemasan
+< 19,Perempuan,2,Bersama orang tua,6 - 7 jam,Tidak pernah,3,4,3,3,3,4,2,2,4,2,2,2,3,2,3,3,2,3,2,2,2,1,2,3,2,2,2,3,Normal
+19–21,Laki-laki,2,Kost / kontrakan,5 - 6 jam,1 - 2 kali,3,3,4,5,4,4,4,3,3,2,3,2,3,3,4,2,3,4,3,4,3,4,3,3,3,3,3,3,Kecenderungan Stres
+< 19,Laki-laki,2,Kost / kontrakan,< 5 jam,1 - 2 kali,3,3,4,4,4,4,4,2,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,2,4,2,3,Kecenderungan Kecemasan
+19–21,Laki-laki,2,Bersama orang tua,5 - 6 jam,Tidak pernah,3,4,2,3,4,5,1,1,2,2,2,2,3,2,1,1,1,1,1,2,1,1,1,2,2,2,2,4,Normal
+< 19,Perempuan,2,Kost / kontrakan,5 - 6 jam,1 - 2 kali,5,4,5,3,3,3,3,2,1,1,1,1,1,1,1,1,2,2,1,1,2,2,2,1,1,1,2,2,Kecenderungan Stres
+< 19,Perempuan,2,Kost / kontrakan,< 5 jam,1 - 2 kali,3,5,5,3,5,5,5,5,3,4,3,4,4,3,4,5,2,5,4,3,4,5,4,5,4,4,4,5,Kecenderungan Stres
+19–21,Laki-laki,2,Kost / kontrakan,5 - 6 jam,Tidak pernah,4,4,4,3,4,4,3,2,2,3,2,3,3,2,2,4,3,4,3,4,4,3,3,4,3,3,3,4,Kecenderungan Kecemasan
+< 19,Laki-laki,2,Kost / kontrakan,< 5 jam,1 - 2 kali,5,5,5,5,5,4,5,1,5,1,3,3,3,3,1,1,1,5,3,3,5,5,5,5,3,3,5,5,Kecenderungan Stres
+< 19,Laki-laki,2,Kost / kontrakan,5 - 6 jam,1 - 2 kali,5,5,5,3,5,5,4,3,3,3,3,3,4,3,1,3,3,4,3,3,3,3,3,4,3,3,3,4,Kecenderungan Stres
+< 19,Laki-laki,2,Kost / kontrakan,5 - 6 jam,Tidak pernah,4,5,5,5,5,5,4,3,1,3,3,2,4,2,2,4,4,5,3,4,4,5,3,4,3,4,5,5,Kecenderungan Stres
+19–21,Laki-laki,2,Bersama orang tua,5 - 6 jam,Tidak pernah,3,5,5,3,2,4,3,2,1,3,1,4,4,2,1,1,5,5,2,4,5,5,3,4,3,1,4,5,Kecenderungan Stres
+19–21,Laki-laki,2,Bersama orang tua,6 - 7 jam,1 - 2 kali,4,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,Normal
+< 19,Laki-laki,2,Bersama orang tua,5 - 6 jam,1 - 2 kali,5,3,2,1,3,3,3,1,1,1,1,1,3,1,1,1,1,1,1,1,1,3,2,3,1,1,1,3,Normal
+19–21,Perempuan,2,Kost / kontrakan,5 - 6 jam,Tidak pernah,4,4,4,4,4,4,4,2,2,2,1,3,2,3,3,4,1,3,1,1,3,4,1,3,2,3,2,3,Kecenderungan Depresi
+19–21,Laki-laki,2,Kost / kontrakan,5 - 6 jam,1 - 2 kali,2,5,3,2,3,3,4,3,3,2,2,2,2,2,2,1,1,5,3,2,2,1,4,3,2,2,4,3,Kecenderungan Stres
+< 19,Laki-laki,2,Bersama orang tua,6 - 7 jam,3 - 4 kali,4,3,3,4,3,3,3,4,1,1,1,3,1,1,1,3,2,2,2,2,2,2,1,1,1,1,1,1,Normal
+< 19,Perempuan,2,Kost / kontrakan,6 - 7 jam,1 - 2 kali,1,4,1,3,3,4,4,3,3,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,Normal
+19–21,Laki-laki,2,Kost / kontrakan,5 - 6 jam,Tidak pernah,5,5,4,5,3,4,4,3,3,2,2,2,2,2,2,1,1,4,3,2,3,2,2,2,2,2,1,5,Kecenderungan Stres
+19–21,Laki-laki,2,Bersama orang tua,< 5 jam,3 - 4 kali,3,4,2,4,3,3,4,3,5,3,3,2,5,4,1,5,5,4,3,4,3,5,3,3,2,2,1,4,Kecenderungan Kecemasan
+< 19,Laki-laki,2,Bersama orang tua,6 - 7 jam,1 - 2 kali,3,4,3,4,5,5,5,2,3,3,2,2,1,1,1,1,3,2,1,3,3,4,3,4,2,2,3,3,Kecenderungan Stres
+< 19,Perempuan,2,Kost / kontrakan,6 - 7 jam,Tidak pernah,2,5,2,5,5,5,3,3,4,3,2,3,2,3,2,1,2,4,3,2,5,5,5,4,1,1,3,3,Kecenderungan Kecemasan
+19–21,Perempuan,2,Bersama orang tua,> 7 jam,1 - 2 kali,3,5,5,2,2,5,2,1,1,1,1,1,1,1,2,1,2,5,1,4,1,1,3,3,1,1,3,2,Kecenderungan Depresi
+19–21,Perempuan,2,Kost / kontrakan,5 - 6 jam,1 - 2 kali,2,1,3,3,3,3,2,2,3,3,3,3,3,3,3,3,3,2,3,3,3,3,3,3,3,2,3,2,Normal
+19–21,Perempuan,2,Bersama orang tua,< 5 jam,1 - 2 kali,3,3,2,4,4,2,3,2,2,2,2,2,1,1,1,1,2,3,2,3,3,4,2,3,3,2,2,4,Kecenderungan Stres
+< 19,Perempuan,2,Kost / kontrakan,5 - 6 jam,Tidak pernah,4,5,3,4,4,5,4,3,3,3,3,2,3,3,3,3,3,3,2,3,3,3,3,3,3,3,3,3,Kecenderungan Depresi
+< 19,Laki-laki,2,Kost / kontrakan,< 5 jam,1 - 2 kali,1,5,3,4,3,4,3,3,3,3,5,3,4,3,2,3,3,4,4,3,4,4,4,4,4,4,4,5,Kecenderungan Stres
+19–21,Laki-laki,2,Kost / kontrakan,5 - 6 jam,1 - 2 kali,5,4,1,5,5,5,4,5,1,2,3,2,2,2,4,3,4,5,3,2,4,3,2,4,3,2,2,3,Kecenderungan Kecemasan
+19–21,Laki-laki,2,Bersama orang tua,< 5 jam,1 - 2 kali,5,5,3,3,3,3,3,3,3,1,3,1,2,1,1,2,1,5,2,1,3,4,3,4,2,2,2,3,Kecenderungan Kecemasan
+19–21,Perempuan,2,Bersama orang tua,< 5 jam,Tidak pernah,3,4,4,5,5,5,4,4,4,4,4,3,3,3,4,4,5,5,4,3,4,5,5,3,3,3,4,3,Kecenderungan Stres
+< 19,Perempuan,2,Bersama orang tua,5 - 6 jam,1 - 2 kali,4,4,4,5,5,5,4,4,5,4,5,5,4,4,4,4,5,5,4,5,4,5,5,5,4,5,5,5,Kecenderungan Depresi
+< 19,Laki-laki,2,Kost / kontrakan,5 - 6 jam,1 - 2 kali,3,3,4,3,3,3,3,2,2,2,2,3,3,2,2,2,1,3,1,2,2,3,2,2,2,2,2,3,Normal
+19–21,Laki-laki,2,Kost / kontrakan,5 - 6 jam,Tidak pernah,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,Kecenderungan Depresi
+19–21,Laki-laki,2,Bersama orang tua,5 - 6 jam,1 - 2 kali,3,3,3,3,2,4,3,1,4,2,1,1,1,1,1,1,1,1,1,1,1,1,1,3,1,2,3,3,Normal
+19–21,Perempuan,2,Kost / kontrakan,6 - 7 jam,1 - 2 kali,5,4,4,2,4,4,4,4,4,1,1,1,1,1,4,4,4,4,4,4,5,1,1,1,1,1,1,4,Kecenderungan Kecemasan
+< 19,Perempuan,2,Bersama orang tua,6 - 7 jam,Tidak pernah,3,4,3,3,4,4,3,3,2,2,2,2,3,2,1,1,3,4,3,3,3,2,2,4,2,2,4,5,Normal
+< 19,Perempuan,2,Kost / kontrakan,5 - 6 jam,1 - 2 kali,3,4,3,1,1,3,4,4,3,3,4,4,3,4,3,4,4,4,4,4,4,4,4,4,3,3,4,3,Normal
+< 19,Perempuan,2,Bersama orang tua,6 - 7 jam,3 - 4 kali,3,4,2,2,4,4,3,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,Normal
+19–21,Perempuan,2,Kost / kontrakan,5 - 6 jam,1 - 2 kali,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,Kecenderungan Depresi
+< 19,Laki-laki,2,Kost / kontrakan,< 5 jam,Tidak pernah,5,5,5,1,1,5,5,1,5,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,4,Normal
+< 19,Laki-laki,2,Kost / kontrakan,5 - 6 jam,3 - 4 kali,4,3,2,3,4,4,3,3,3,3,3,3,3,3,2,3,3,4,3,3,4,4,3,3,3,4,3,4,Normal
+19–21,Perempuan,2,Kost / kontrakan,5 - 6 jam,Tidak pernah,2,3,3,3,4,3,3,1,2,3,3,2,3,2,2,2,4,4,2,3,3,2,3,4,2,2,3,3,Normal
+19–21,Perempuan,2,Bersama orang tua,5 - 6 jam,1 - 2 kali,5,3,5,3,2,5,2,3,1,1,1,1,3,1,1,1,1,5,1,1,3,2,3,3,2,3,3,5,Kecenderungan Stres
+< 19,Laki-laki,2,Bersama orang tua,6 - 7 jam,1 - 2 kali,3,1,5,1,4,2,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,Kecenderungan Depresi
+< 19,Perempuan,2,Bersama orang tua,< 5 jam,1 - 2 kali,4,3,4,3,5,4,4,4,4,4,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,Normal
+< 19,Perempuan,2,Bersama orang tua,5 - 6 jam,1 - 2 kali,1,2,3,3,3,2,3,3,2,2,2,2,2,2,2,2,3,3,2,2,2,2,2,2,2,2,2,2,Kecenderungan Kecemasan
+< 19,Perempuan,2,Kost / kontrakan,5 - 6 jam,Tidak pernah,2,1,2,2,2,1,2,3,4,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,Normal
+< 19,Laki-laki,2,Kost / kontrakan,5 - 6 jam,1 - 2 kali,3,4,3,2,4,3,3,3,2,1,2,2,1,1,3,1,3,3,2,2,1,3,2,3,2,3,3,3,Kecenderungan Stres
+19–21,Laki-laki,2,Bersama orang tua,5 - 6 jam,Tidak pernah,5,5,5,3,4,5,5,3,4,3,2,2,3,2,1,1,1,1,1,1,3,1,1,1,1,1,1,3,Normal
+19–21,Laki-laki,2,Bersama orang tua,6 - 7 jam,3 - 4 kali,3,3,3,4,3,4,4,3,3,3,2,2,2,2,2,2,2,1,1,3,3,3,3,3,3,3,3,3,Normal
+19–21,Laki-laki,2,Bersama orang tua,< 5 jam,> 4 kali,2,3,3,3,3,3,3,4,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,4,Kecenderungan Stres
+19–21,Laki-laki,2,Bersama orang tua,5 - 6 jam,3 - 4 kali,3,3,5,3,5,5,4,4,1,2,2,2,1,1,2,1,2,3,2,3,3,3,3,3,1,1,4,4,Normal
+19–21,Laki-laki,2,Bersama orang tua,< 5 jam,1 - 2 kali,4,4,2,3,3,2,3,4,3,4,3,3,2,5,3,3,4,4,3,2,2,3,5,3,3,2,3,2,Kecenderungan Kecemasan
+< 19,Perempuan,2,Kost / kontrakan,5 - 6 jam,1 - 2 kali,3,3,3,3,3,3,3,3,1,2,2,2,4,1,2,3,3,3,2,2,3,1,2,1,1,1,2,3,Normal
+< 19,Laki-laki,2,Bersama orang tua,< 5 jam,1 - 2 kali,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,Normal
+< 19,Laki-laki,2,Bersama orang tua,6 - 7 jam,1 - 2 kali,4,4,3,3,4,3,2,5,1,1,1,1,2,2,1,1,4,4,3,2,2,3,3,2,2,2,2,4,Kecenderungan Kecemasan
+19–21,Laki-laki,2,Kost / kontrakan,5 - 6 jam,1 - 2 kali,4,4,5,4,4,4,5,4,3,2,2,3,4,3,3,4,5,4,3,4,4,5,4,2,2,3,2,3,Kecenderungan Kecemasan
+< 19,Laki-laki,2,Bersama orang tua,5 - 6 jam,1 - 2 kali,3,4,3,3,3,4,2,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,5,Kecenderungan Stres
+< 19,Laki-laki,2,Bersama orang tua,5 - 6 jam,Tidak pernah,4,4,4,3,3,4,4,3,2,2,4,2,2,2,4,2,4,3,2,4,3,3,2,4,3,3,4,5,Kecenderungan Kecemasan
+< 19,Laki-laki,2,Kost / kontrakan,< 5 jam,Tidak pernah,3,3,3,2,4,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,Kecenderungan Stres
+< 19,Perempuan,2,Kost / kontrakan,< 5 jam,Tidak pernah,3,4,4,4,4,4,4,3,4,4,4,4,4,2,2,1,2,4,2,2,4,4,4,2,3,2,4,4,Kecenderungan Depresi
+22–24,Laki-laki,6,Kost / kontrakan,< 5 jam,1 - 2 kali,3,2,3,3,4,5,5,4,2,1,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,Normal
+< 19,Perempuan,2,Bersama orang tua,5 - 6 jam,Tidak pernah,3,5,4,3,3,4,4,4,4,4,5,2,5,3,5,5,5,5,5,5,5,5,5,5,5,1,5,5,Kecenderungan Stres
+< 19,Perempuan,2,Kost / kontrakan,6 - 7 jam,1 - 2 kali,5,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,Kecenderungan Depresi
+< 19,Perempuan,2,Bersama orang tua,5 - 6 jam,Tidak pernah,2,2,3,5,5,5,4,3,3,3,4,2,3,4,5,2,4,5,4,4,2,2,3,4,5,3,2,5,Kecenderungan Kecemasan
+19–21,Perempuan,2,Bersama orang tua,< 5 jam,1 - 2 kali,3,4,3,3,4,4,5,2,3,3,4,1,5,2,2,4,3,5,4,5,5,1,5,4,5,3,2,5,Kecenderungan Depresi
+< 19,Perempuan,2,Bersama orang tua,6 - 7 jam,1 - 2 kali,4,4,4,4,4,4,3,3,3,3,4,3,2,2,1,2,3,2,2,3,4,3,3,3,4,3,3,4,Kecenderungan Stres
